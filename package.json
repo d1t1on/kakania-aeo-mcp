@@ -1,0 +1,28 @@
+{
+  "name": "kakania-aeo-mcp",
+  "version": "1.0.0",
+  "description": "CLI & Remote MCP connector for Kakania AEO — 3-second AI Search Readiness auditor, llms.txt validator, and AI crawler diagnostics.",
+  "type": "module",
+  "bin": {
+    "kakania-aeo": "./bin/kakania-aeo.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "llms-txt",
+    "aeo",
+    "geo",
+    "seo",
+    "ai-search",
+    "cloudflare-workers"
+  ],
+  "homepage": "https://kakania.org",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/d1t1on/kakania-aeo-mcp.git"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
